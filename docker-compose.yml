@@ -20,5 +20,7 @@ services:
           target: /code/app
         - action: rebuild
           path: requirements.txt
+    volumes:
+      - ./uploads:/code/uploads
 volumes:
   pgdata:
