@@ -22,5 +22,7 @@ services:
           path: requirements.txt
     volumes:
       - ./uploads:/code/uploads
+    environment:
+      DATABASE_URL: postgresql+asyncpg://app:app@db:5432/docintel
 volumes:
   pgdata:

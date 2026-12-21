@@ -6,3 +6,6 @@ pydantic
 python-dotenv
 openai
 python-multipart
+sqlalchemy[asyncio]
+asyncpg
+alembic
